@@ -35,8 +35,8 @@
 
 | 项目名称 | 描述 | 技术栈 |
 | :--- | :--- | :--- |
-| **[YouzaiWorldCore](https://github.com/Youzai-World-Team/YouzaiWorldCore)** | 服务器核心模组，负责玩法逻辑与机制实现 | `Java` / `Kotlin` |
-| **[YouzaiWorldWebNew](https://github.com/Youzai-World-Team/YouzaiWorldWebNew)** | 服务器官方网站源码 | `HTML` / `CSS` / `JS` |
+| **[YouzaiWorldCore](https://github.com/Youzai-World-Team/YouzaiWorldCore)** | 服务器核心模组，负责玩法逻辑与机制实现 | `Java` / `mcfunction` |
+| **[YouzaiWorldWebNew](https://github.com/Youzai-World-Team/YouzaiWorldWebNew)** | 服务器官方网站源码 | `Vue` |
 
 ## 🚀 如何加入我们 (Join Us)
 
