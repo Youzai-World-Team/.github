@@ -1,8 +1,7 @@
 # 🌟 Youzai World Team (悠哉世界开发团队)
 
 <p align="center">
-  <!-- TODO: 请将下方 src 链接替换为您团队的 Logo 或 Banner 图床地址 -->
-  <img src="https://via.placeholder.com/1200x300/4CAF50/FFFFFF?text=Youzai+World+Team" alt="Banner">
+  <img src="https://mcyzw.top/images/banner.webp" alt="Banner">
 </p>
 
 <p align="center">
