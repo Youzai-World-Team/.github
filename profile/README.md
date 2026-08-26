@@ -36,6 +36,9 @@
 | :--- | :--- | :--- |
 | **[YouzaiWorldCore](https://github.com/Youzai-World-Team/YouzaiWorldCore)** | 服务器核心模组，负责玩法逻辑与机制实现 | `Java` / `mcfunction` |
 | **[YouzaiWorldWebNew](https://github.com/Youzai-World-Team/YouzaiWorldWebNew)** | 服务器官方网站源码 | `Vue` |
+| **[YouzaiWorldApi](https://github.com/Youzai-World-Team/YouzaiWorldApi)** | 服务器后端 API 服务 | `Vue` |
+| **[YouzaiWorldWebAssets](https://github.com/Youzai-World-Team/YouzaiWorldWebAssets)** | 网站静态资源与素材 | `Shell` |
+| **[YouzaiWorldDonaimEmailWorker](https://github.com/Youzai-World-Team/YouzaiWorldDonaimEmailWorker)** | 域名邮箱自动化 Worker | `JavaScript` |
 
 ## 🚀 如何加入我们 (Join Us)
 
